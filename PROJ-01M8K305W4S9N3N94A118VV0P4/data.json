@@ -1,0 +1,13 @@
+{
+  "project_id": "PROJ-01M8K305W4S9N3N94A118VV0P4",
+  "project_idx": 241,
+  "name": "AGRO",
+  "short_name": null,
+  "domain": "breisera.com",
+  "backend_domain": null,
+  "brand": null,
+  "numbers": null,
+  "compression_effort": "FAST",
+  "delivery_mode": "off",
+  "private_aws": false
+}
