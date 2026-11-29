@@ -1,1 +1,2 @@
 {"ts":"2026-11-29T07:23:40.890Z","reason":"upserted project \"AGRO\" (project_id=PROJ-01M8K305W4S9N3N94A118VV0P4)","actor":"user","entities":[{"kind":"project","id":"PROJ-01M8K305W4S9N3N94A118VV0P4","action":"update","change_kind":"project_document"}]}
+{"ts":"2026-11-29T07:24:25.189Z","reason":"upserted project \"AGRO\" (project_id=PROJ-01M8K305W4S9N3N94A118VV0P4)","actor":"user","entities":[{"kind":"project","id":"PROJ-01M8K305W4S9N3N94A118VV0P4","action":"update","change_kind":"project_data"}]}
