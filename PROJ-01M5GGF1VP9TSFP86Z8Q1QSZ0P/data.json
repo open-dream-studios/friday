@@ -9,5 +9,5 @@
   "numbers": null,
   "compression_effort": "FAST",
   "delivery_mode": "off",
-  "private_aws": true
+  "private_aws": false
 }
