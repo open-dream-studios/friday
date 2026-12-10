@@ -625,3 +625,4 @@
 {"ts":"2026-12-08T10:28:36.431Z","reason":"boot","actor":"boot","entities":[{"kind":"project","id":"PROJ-3133159650","action":"update","change_kind":"project_document"}]}
 {"ts":"2026-12-10T01:06:41.873Z","reason":"boot","actor":"boot","entities":[{"kind":"project","id":"PROJ-3133159650","action":"update","change_kind":"project_document"}]}
 {"ts":"2026-12-10T09:06:19.834Z","reason":"boot","actor":"boot","entities":[{"kind":"project","id":"PROJ-3133159650","action":"update","change_kind":"project_document"}]}
+{"ts":"2026-12-10T21:22:33.164Z","reason":"created document \"CMS MCP Connection (How To)\" via editor (id=doc_01M9GXC2VA192WPT7DFNGTVCW1)","actor":"user","entities":[{"kind":"project","id":"PROJ-3133159650","action":"update","change_kind":"project_document"}]}
