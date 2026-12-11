@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMXB6TJPDAPAX8Y3M0M22",
+  "identifier": "hs-family-foundation",
+  "type": "Foundation",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "foundation"
+  }
+}

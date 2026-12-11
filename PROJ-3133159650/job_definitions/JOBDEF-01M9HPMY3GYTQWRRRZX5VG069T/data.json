@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMY3GYTQWRRRZX5VG069T",
+  "identifier": "hs-family-remodel",
+  "type": "Remodeling (Whole Project)",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "remodel"
+  }
+}

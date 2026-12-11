@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN1M4H1E2BT3KZRBE8EPS",
+  "identifier": "hs-type-interior-remodeling",
+  "type": "Interior Remodeling",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 54,
+      "job_definition_id": "JOBDEF-01M9HPMX3KJNBXH6TBDN4G5BEC",
+      "identifier": "hs-family-interior"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Interior Remodeling"
+  }
+}

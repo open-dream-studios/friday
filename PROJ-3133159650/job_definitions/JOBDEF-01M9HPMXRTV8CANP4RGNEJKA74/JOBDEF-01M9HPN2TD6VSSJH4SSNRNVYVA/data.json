@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN2TD6VSSJH4SSNRNVYVA",
+  "identifier": "hs-type-mini-split",
+  "type": "Mini Split",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 59,
+      "job_definition_id": "JOBDEF-01M9HPMXRTV8CANP4RGNEJKA74",
+      "identifier": "hs-family-hvac"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Mini Split"
+  }
+}

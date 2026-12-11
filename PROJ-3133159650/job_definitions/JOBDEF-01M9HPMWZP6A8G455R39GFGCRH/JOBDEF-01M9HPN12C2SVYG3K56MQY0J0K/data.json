@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN12C2SVYG3K56MQY0J0K",
+  "identifier": "hs-type-gutters",
+  "type": "Gutters",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 53,
+      "job_definition_id": "JOBDEF-01M9HPMWZP6A8G455R39GFGCRH",
+      "identifier": "hs-family-exterior"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Gutters"
+  }
+}

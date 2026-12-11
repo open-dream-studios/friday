@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN2C90Y72GYKH4T0NNYMB",
+  "identifier": "hs-type-foundation-repair",
+  "type": "Foundation Repair",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 56,
+      "job_definition_id": "JOBDEF-01M9HPMXB6TJPDAPAX8Y3M0M22",
+      "identifier": "hs-family-foundation"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Foundation Repair"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMZ5A8JXZZ5Q1H45PGBTQ",
+  "identifier": "hs-type-garage-build",
+  "type": "Garage Build",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 46,
+      "job_definition_id": "JOBDEF-01M9HPMW64Z0F2YKSKX4D124R1",
+      "identifier": "hs-family-garage"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Garage Build"
+  }
+}

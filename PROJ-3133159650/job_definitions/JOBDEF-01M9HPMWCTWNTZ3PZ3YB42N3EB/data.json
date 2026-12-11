@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMWCTWNTZ3PZ3YB42N3EB",
+  "identifier": "hs-family-bath",
+  "type": "Bathrooms",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "bath"
+  }
+}

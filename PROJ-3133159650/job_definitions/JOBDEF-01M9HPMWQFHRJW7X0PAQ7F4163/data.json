@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMWQFHRJW7X0PAQ7F4163",
+  "identifier": "hs-family-addition",
+  "type": "Additions",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "addition"
+  }
+}

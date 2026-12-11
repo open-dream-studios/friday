@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMXWA3E9EB60SC83A0WFR",
+  "identifier": "hs-family-concrete",
+  "type": "Concrete",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "concrete"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN28QVE48YMYM57SDE5F3",
+  "identifier": "hs-type-structural",
+  "type": "Structural",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 55,
+      "job_definition_id": "JOBDEF-01M9HPMX7GJRDKRTWB8S8YRDM0",
+      "identifier": "hs-family-insurance"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Structural"
+  }
+}

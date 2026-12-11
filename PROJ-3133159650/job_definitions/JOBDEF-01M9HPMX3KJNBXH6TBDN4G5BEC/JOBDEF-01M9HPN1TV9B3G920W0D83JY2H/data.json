@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN1TV9B3G920W0D83JY2H",
+  "identifier": "hs-type-drywall",
+  "type": "Drywall",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 54,
+      "job_definition_id": "JOBDEF-01M9HPMX3KJNBXH6TBDN4G5BEC",
+      "identifier": "hs-family-interior"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Drywall"
+  }
+}

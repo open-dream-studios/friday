@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN09H39KYW9M9W731AACW",
+  "identifier": "hs-type-basement",
+  "type": "Basement",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 50,
+      "job_definition_id": "JOBDEF-01M9HPMWKW13RA1ZJ2HKRHPBN7",
+      "identifier": "hs-family-basement"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Basement"
+  }
+}

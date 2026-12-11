@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMX3KJNBXH6TBDN4G5BEC",
+  "identifier": "hs-family-interior",
+  "type": "Interior",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "interior"
+  }
+}

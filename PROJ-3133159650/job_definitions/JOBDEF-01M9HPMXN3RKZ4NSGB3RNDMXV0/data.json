@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMXN3RKZ4NSGB3RNDMXV0",
+  "identifier": "hs-family-plumbing",
+  "type": "Plumbing",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "plumbing"
+  }
+}

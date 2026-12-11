@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMX7GJRDKRTWB8S8YRDM0",
+  "identifier": "hs-family-insurance",
+  "type": "Insurance & Restoration",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "insurance"
+  }
+}

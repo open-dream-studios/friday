@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMXRTV8CANP4RGNEJKA74",
+  "identifier": "hs-family-hvac",
+  "type": "HVAC",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "hvac"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN2XY4D9FHHBYFEXF31QH",
+  "identifier": "hs-type-concrete",
+  "type": "Concrete",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 60,
+      "job_definition_id": "JOBDEF-01M9HPMXWA3E9EB60SC83A0WFR",
+      "identifier": "hs-family-concrete"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Concrete"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN195QW2SJHDJ7E2KZH85",
+  "identifier": "hs-type-windows",
+  "type": "Windows",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 53,
+      "job_definition_id": "JOBDEF-01M9HPMWZP6A8G455R39GFGCRH",
+      "identifier": "hs-family-exterior"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Windows"
+  }
+}

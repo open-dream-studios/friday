@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN1YBVTNMHVCGSM2KERSS",
+  "identifier": "hs-type-flooring",
+  "type": "Flooring",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 54,
+      "job_definition_id": "JOBDEF-01M9HPMX3KJNBXH6TBDN4G5BEC",
+      "identifier": "hs-family-interior"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Flooring"
+  }
+}

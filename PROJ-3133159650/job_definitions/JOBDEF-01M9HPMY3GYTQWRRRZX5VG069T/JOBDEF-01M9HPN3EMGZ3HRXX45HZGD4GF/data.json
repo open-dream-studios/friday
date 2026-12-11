@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN3EMGZ3HRXX45HZGD4GF",
+  "identifier": "hs-type-misc-remodeling",
+  "type": "Misc. Remodeling",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 62,
+      "job_definition_id": "JOBDEF-01M9HPMY3GYTQWRRRZX5VG069T",
+      "identifier": "hs-family-remodel"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Misc. Remodeling"
+  }
+}

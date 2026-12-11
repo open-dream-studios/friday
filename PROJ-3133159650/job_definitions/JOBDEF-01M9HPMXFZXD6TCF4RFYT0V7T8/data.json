@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMXFZXD6TCF4RFYT0V7T8",
+  "identifier": "hs-family-electrical",
+  "type": "Electrical",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "electrical"
+  }
+}

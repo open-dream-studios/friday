@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN2FXPQP2DM99JEC14543",
+  "identifier": "hs-type-electrical",
+  "type": "Electrical",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 57,
+      "job_definition_id": "JOBDEF-01M9HPMXFZXD6TCF4RFYT0V7T8",
+      "identifier": "hs-family-electrical"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Electrical"
+  }
+}

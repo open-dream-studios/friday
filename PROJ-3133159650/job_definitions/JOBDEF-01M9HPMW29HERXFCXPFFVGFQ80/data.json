@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMW29HERXFCXPFFVGFQ80",
+  "identifier": "hs-family-deck",
+  "type": "Decks & Patios",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "deck"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMYSGGSZEQ488R2VJW1YV",
+  "identifier": "hs-type-roof-building",
+  "type": "Roof Building",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 45,
+      "job_definition_id": "JOBDEF-01M9HPMW29HERXFCXPFFVGFQ80",
+      "identifier": "hs-family-deck"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Roof Building"
+  }
+}

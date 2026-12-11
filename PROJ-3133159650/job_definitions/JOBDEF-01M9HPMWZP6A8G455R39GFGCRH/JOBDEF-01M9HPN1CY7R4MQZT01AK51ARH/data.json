@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN1CY7R4MQZT01AK51ARH",
+  "identifier": "hs-type-exterior-remodel",
+  "type": "Exterior Remodel",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 53,
+      "job_definition_id": "JOBDEF-01M9HPMWZP6A8G455R39GFGCRH",
+      "identifier": "hs-family-exterior"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Exterior Remodel"
+  }
+}

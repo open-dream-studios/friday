@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMZHE2PBMBASNRMZ0PFWM",
+  "identifier": "hs-type-exterior-paint",
+  "type": "Exterior Paint",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 47,
+      "job_definition_id": "JOBDEF-01M9HPMW9BSFY40CGATKKK88CG",
+      "identifier": "hs-family-paint"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Exterior Paint"
+  }
+}

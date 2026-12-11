@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN31K2D067FQ2M8MR4WRD",
+  "identifier": "hs-type-demolition",
+  "type": "Demolition",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 61,
+      "job_definition_id": "JOBDEF-01M9HPMXZYQZ7TFM0XF0BATVRZ",
+      "identifier": "hs-family-demolition"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Demolition"
+  }
+}

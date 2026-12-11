@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN25C3RJY25STXVYCADJ0",
+  "identifier": "hs-type-insurance-general",
+  "type": "Insurance - General",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 55,
+      "job_definition_id": "JOBDEF-01M9HPMX7GJRDKRTWB8S8YRDM0",
+      "identifier": "hs-family-insurance"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Insurance - General"
+  }
+}

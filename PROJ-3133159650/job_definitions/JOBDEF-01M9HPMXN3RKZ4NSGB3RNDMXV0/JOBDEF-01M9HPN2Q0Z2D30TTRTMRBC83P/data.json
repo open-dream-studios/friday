@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN2Q0Z2D30TTRTMRBC83P",
+  "identifier": "hs-type-plumbing",
+  "type": "Plumbing",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 58,
+      "job_definition_id": "JOBDEF-01M9HPMXN3RKZ4NSGB3RNDMXV0",
+      "identifier": "hs-family-plumbing"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Plumbing"
+  }
+}

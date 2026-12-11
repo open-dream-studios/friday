@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPN3AV36FQB5M89N7X273G",
+  "identifier": "hs-type-remodel-flip",
+  "type": "Remodel - Flip",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 62,
+      "job_definition_id": "JOBDEF-01M9HPMY3GYTQWRRRZX5VG069T",
+      "identifier": "hs-family-remodel"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Remodel - Flip"
+  }
+}

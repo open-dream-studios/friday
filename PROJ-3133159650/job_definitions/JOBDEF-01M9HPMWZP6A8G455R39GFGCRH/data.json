@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMWZP6A8G455R39GFGCRH",
+  "identifier": "hs-family-exterior",
+  "type": "Exterior",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "exterior"
+  }
+}

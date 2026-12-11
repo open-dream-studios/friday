@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "jd_01KSX9HKEC9G61P8N2XRVKBZ4K",
+  "identifier": "addition-job",
+  "type": "Addition",
+  "description": "Home addition job",
+  "parent_chain": [
+    {
+      "id": 51,
+      "job_definition_id": "JOBDEF-01M9HPMWQFHRJW7X0PAQ7F4163",
+      "identifier": "hs-family-addition"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Addition"
+  }
+}

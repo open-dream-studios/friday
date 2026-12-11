@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9HPMWVPE5V59TVPD3WX4545",
+  "identifier": "hs-family-new",
+  "type": "New Construction",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "type_family": "new"
+  }
+}
