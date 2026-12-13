@@ -15,3 +15,4 @@
 {"ts":"2026-09-08T15:22:16.627Z","reason":"boot","actor":"boot","entities":[]}
 {"ts":"2026-11-19T04:50:25.263Z","reason":"boot","actor":"boot","entities":[{"kind":"project","id":"PROJ-3070432425","action":"update","change_kind":"project_data"}]}
 {"ts":"2026-11-19T05:15:53.644Z","reason":"boot","actor":"boot","entities":[{"kind":"project","id":"PROJ-3070432425","action":"update","change_kind":"project_data"}]}
+{"ts":"2026-12-13T06:49:47.410Z","reason":"boot","actor":"boot","entities":[{"kind":"job_definition","id":"","action":"update","change_kind":"job_definition_document"}]}

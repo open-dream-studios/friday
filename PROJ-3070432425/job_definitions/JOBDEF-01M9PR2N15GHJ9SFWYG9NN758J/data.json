@@ -1,0 +1,10 @@
+{
+  "job_definition_id": "JOBDEF-01M9PR2N15GHJ9SFWYG9NN758J",
+  "identifier": "test",
+  "type": "TEST",
+  "description": null,
+  "parent_chain": [],
+  "profile": {
+    "service_calls": true
+  }
+}
