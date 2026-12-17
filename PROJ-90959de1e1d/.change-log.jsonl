@@ -44,3 +44,4 @@
 {"ts":"2026-11-19T04:50:26.136Z","reason":"boot","actor":"boot","entities":[{"kind":"project","id":"PROJ-90959de1e1d","action":"update","change_kind":"project_data"}]}
 {"ts":"2026-11-19T05:15:54.530Z","reason":"boot","actor":"boot","entities":[{"kind":"project","id":"PROJ-90959de1e1d","action":"update","change_kind":"project_data"}]}
 {"ts":"2026-12-11T05:30:32.267Z","reason":"boot","actor":"boot","entities":[]}
+{"ts":"2026-12-17T02:32:26.751Z","reason":"uploaded document \"Restoration Packages V2.pdf\" (id=doc_01MA0XFTAJ8PRENSB7VNT7GF2C)","actor":"user","entities":[{"kind":"project","id":"PROJ-90959de1e1d","action":"update","change_kind":"project_document"}]}
