@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01MAG2R5RPD3H551E8K2SA1418",
+  "identifier": "hs-type-retaining-wall",
+  "type": "Retaining Wall",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 60,
+      "job_definition_id": "JOBDEF-01M9HPMXWA3E9EB60SC83A0WFR",
+      "identifier": "hs-family-concrete"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Retaining Wall"
+  }
+}

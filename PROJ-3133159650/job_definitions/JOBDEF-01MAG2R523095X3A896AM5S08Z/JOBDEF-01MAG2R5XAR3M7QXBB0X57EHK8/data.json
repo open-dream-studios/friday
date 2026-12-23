@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01MAG2R5XAR3M7QXBB0X57EHK8",
+  "identifier": "hs-type-commercial",
+  "type": "Commercial",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 102,
+      "job_definition_id": "JOBDEF-01MAG2R523095X3A896AM5S08Z",
+      "identifier": "hs-family-commercial"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Commercial"
+  }
+}

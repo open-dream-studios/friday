@@ -1,0 +1,16 @@
+{
+  "job_definition_id": "JOBDEF-01MAG2R5GK0BCEWX9YME5BRCXZ",
+  "identifier": "hs-type-metal-building",
+  "type": "Metal Building",
+  "description": null,
+  "parent_chain": [
+    {
+      "id": 52,
+      "job_definition_id": "JOBDEF-01M9HPMWVPE5V59TVPD3WX4545",
+      "identifier": "hs-family-new"
+    }
+  ],
+  "profile": {
+    "hubspot_project_type": "Metal Building"
+  }
+}
