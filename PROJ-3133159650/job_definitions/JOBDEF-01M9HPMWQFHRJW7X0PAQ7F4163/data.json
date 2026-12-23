@@ -6,6 +6,7 @@
   "parent_chain": [],
   "profile": {
     "type_family": "addition",
+    "heading_only": true,
     "booking_employee_ids": [
       "EMP-01KKSZ0R3G8P0D630KDFDRPN12"
     ],

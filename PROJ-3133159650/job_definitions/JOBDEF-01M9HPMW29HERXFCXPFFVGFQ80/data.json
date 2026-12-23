@@ -6,6 +6,7 @@
   "parent_chain": [],
   "profile": {
     "type_family": "deck",
+    "heading_only": true,
     "booking_employee_ids": [
       "EMP-01M76T9P4XMAH3DBEK4CAR4JZ0"
     ],

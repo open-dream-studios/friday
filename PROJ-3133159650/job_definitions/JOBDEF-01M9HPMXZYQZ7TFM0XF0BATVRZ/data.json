@@ -6,6 +6,7 @@
   "parent_chain": [],
   "profile": {
     "type_family": "demolition",
+    "heading_only": true,
     "booking_minimum_price": 20000
   }
 }

@@ -7,6 +7,7 @@
   "profile": {
     "bookable": "no",
     "type_family": "plumbing",
-    "booking_note": "Not done on its own"
+    "booking_note": "Not done on its own",
+    "heading_only": true
   }
 }
