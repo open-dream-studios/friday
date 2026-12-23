@@ -5,6 +5,8 @@
   "description": null,
   "parent_chain": [],
   "profile": {
-    "type_family": "plumbing"
+    "bookable": "no",
+    "type_family": "plumbing",
+    "booking_note": "Not done on its own"
   }
 }

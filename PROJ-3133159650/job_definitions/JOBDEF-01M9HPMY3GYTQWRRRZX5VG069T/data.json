@@ -5,6 +5,7 @@
   "description": null,
   "parent_chain": [],
   "profile": {
-    "type_family": "remodel"
+    "type_family": "remodel",
+    "booking_minimum_price": 20000
   }
 }

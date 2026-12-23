@@ -11,6 +11,8 @@
     }
   ],
   "profile": {
+    "bookable": "ask_first",
+    "booking_note": "Discuss before booking",
     "hubspot_project_type": "New Construction"
   }
 }

@@ -11,6 +11,11 @@
     }
   ],
   "profile": {
-    "hubspot_project_type": "Deck Building"
+    "booking_employee_ids": [
+      "EMP-01M76T9P4XMAH3DBEK4CAR4JZ0",
+      "EMP-01KKSZ0R3G8P0D630KDFDRPN12"
+    ],
+    "hubspot_project_type": "Deck Building",
+    "booking_minimum_price": 10000
   }
 }

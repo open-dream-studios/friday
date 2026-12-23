@@ -5,6 +5,7 @@
   "description": null,
   "parent_chain": [],
   "profile": {
-    "type_family": "garage"
+    "type_family": "garage",
+    "booking_minimum_price": 20000
   }
 }

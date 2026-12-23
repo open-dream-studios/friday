@@ -5,6 +5,8 @@
   "description": null,
   "parent_chain": [],
   "profile": {
-    "type_family": "electrical"
+    "bookable": "no",
+    "type_family": "electrical",
+    "booking_note": "Not done on its own"
   }
 }

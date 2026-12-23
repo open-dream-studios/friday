@@ -5,6 +5,10 @@
   "description": null,
   "parent_chain": [],
   "profile": {
-    "type_family": "basement"
+    "type_family": "basement",
+    "booking_employee_ids": [
+      "EMP-01KKSZ0R3G8P0D630KDFDRPN12"
+    ],
+    "booking_minimum_price": 20000
   }
 }

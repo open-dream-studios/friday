@@ -11,6 +11,9 @@
     }
   ],
   "profile": {
+    "booking_employee_ids": [
+      "EMP-01M76T9P4XMAH3DBEK4CAR4JZ0"
+    ],
     "hubspot_project_type": "Roofing"
   }
 }

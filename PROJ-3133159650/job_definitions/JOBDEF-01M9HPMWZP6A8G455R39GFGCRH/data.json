@@ -5,6 +5,7 @@
   "description": null,
   "parent_chain": [],
   "profile": {
-    "type_family": "exterior"
+    "type_family": "exterior",
+    "booking_minimum_price": 20000
   }
 }

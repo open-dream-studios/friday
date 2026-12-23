@@ -5,6 +5,8 @@
   "description": null,
   "parent_chain": [],
   "profile": {
-    "type_family": "hvac"
+    "bookable": "no",
+    "type_family": "hvac",
+    "booking_note": "Not done on its own"
   }
 }

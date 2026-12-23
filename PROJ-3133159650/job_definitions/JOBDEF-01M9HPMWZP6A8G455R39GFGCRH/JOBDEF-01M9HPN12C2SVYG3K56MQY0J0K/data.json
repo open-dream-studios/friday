@@ -11,6 +11,9 @@
     }
   ],
   "profile": {
-    "hubspot_project_type": "Gutters"
+    "bookable": "no",
+    "booking_note": "Not done on its own",
+    "hubspot_project_type": "Gutters",
+    "booking_minimum_price": null
   }
 }
