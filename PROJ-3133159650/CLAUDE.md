@@ -77,3 +77,26 @@
 
 - POLICY: 3D design presentation sets are visualization-only; the proposal governs scope and field measurement governs dimensions: Customer-signed 3D design presentation sets carry a disclaimer that drawings are for general visualization and structural reference only, dimensions are approximate, field measurements govern, and rendered colors/materials are not selections; where a presentation set shows dimensions, finishes, or elements that differ from the proposal, the proposal defines contracted scope and the difference is logged as an open conflict for the PM rather than adopted into the plan. (Unvetted, Confidence 60% → General)
 - POLICY: Drywall on an existing masonry wall carries a furring or framed-wall task and a moisture strategy: Where drywall is specified over an existing brick or block wall, the plan carries an explicit furring-strip or framed-wall task (with any insulation and vapor control decided) ahead of the drywall hang; drywall square footage on a masonry wall is never sized as if it were on framed studs. (Unvetted, Confidence 55% → Structure & Site)
+
+## Company Memory
+
+What the company's AI has been taught (pinned by people) and has learned from what people did with its work. Follow it unless a source for this job says otherwise.
+
+### Money Review — Playbook
+- A PO is the house number with a digit before it: 1424 is job 1 at number 424, 2424 a second job there. Also written 1-424.
+- PO "Internal", "Tri Cities" or "office" means the company itself: overhead. Exception: a job's number written by hand beside it. 176 Harwood is a job when it is named.
+- "TPP" or a worker's name as PO means the tool purchase program: overhead.tools. But a tool bought under a job's PO is that job's, also when the office put it in the tool program: then likely, and say so.
+- Overhead is all spending that is not one job's cost. A missing job is not overhead: then it can't be told.
+- Landfill tickets have the job written on them by hand. If not, the driver's log of that day and the day before says where the load came from.
+- Customers are usually charged the price plus 10%. A price on a change order that fits so is a lead, useless for small sums.
+- An Amazon order whose own PO says only "internal" or "office" is always overhead, whatever else speaks for a job. Names the PO a job or an address too, it is read like any other.
+- Some orders were made from private Amazon accounts, and their order lists will never come. Never name such a list as the paper that would settle it: say that a word from the buyer would.
+
+### Money Review — Rules
+- Lowe's, card 5213: it is on file for the business, anybody may have ordered with it. Its holder's time clock, log and other purchases count little there. Look who placed the order, the PO and the pickup name.
+- Everybody rents machines on one card: its holder says nothing about the job.
+- QuickBooks' category "OVERHEAD Fallon" is used for most suppliers and proves nothing. A bill note that begins with "Bill:" is a copy of the Buildertrend entry.
+- "Buildertrend Misc.", "Misc" or "Gas" instead of a store's name is the office's placeholder: the entry can still be the one.
+- An entry on the company's own job beside one on a real job, same sum and day, is the same purchase entered twice.
+- Card 6708: the person whose name is on it no longer uses it, since May 2026 somebody else does. So for a purchase of May 2026 or later the time clock, log or jobs of that name say nothing. Look who bought it on the receipt, in the logs and by the PO.
+- Payments to Lucro, Toyota and John Deere are overhead, not loans: no loan money of theirs ever came into the bank.
